@@ -1,0 +1,104 @@
+<html>
+    <head>
+        <title>
+Portfolio Website
+        </title>
+        <style>
+            .topnav{
+                overflow:  hidden;
+                background-color: #333;
+            }
+            .topnav a{
+                float: left;
+                color: chartreuse;
+                padding: 10px;
+                text-align: center;
+                text-decoration: underline;
+                font-size: 18px;
+                
+            }
+            .topnav a:hover{
+                background-color: coral;
+                color:white;
+            }
+            .topnav a.active{
+                background-color: yellowgreen;
+                color: white;
+            }
+            body{
+                background-color: lightslategray;
+                text-align: center;
+            }
+            .one{
+                display:grid;
+                grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+                gap: 20px;
+                padding: 20px;
+                
+                max-width: 1200px;
+                margin-top: 100px ;
+
+            }
+            .two{
+                background: #fff;
+                border-radius: 8px;
+                overflow:hidden;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+                text-align: center;
+                transition: transform 0.2s;
+
+            }
+           .two:hover{
+            transform: scale(1.2);
+           }
+           .two img{
+width: 100%;
+height: 180px;
+object-fit: cover;
+           }
+           .two h2{
+            margin: 10px 0;
+           }
+           .two a{
+            display: inline-block;
+            margin: 10px;
+            padding: 8px 16px;
+            background: lightskyblue;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+           }
+           .two a:hover{
+            background: deepskyblue;
+           }
+        </style>
+    </head>
+    <body>
+        <div class="topnav">
+            <a  href="index.html">Home</a>
+            <a href="skills.html">Skills</a>
+            <a class="active" href="projects.html">Projects</a>
+              <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <h1>My projects</h1>
+        <p>click a project to view details or live demo</p>
+        <div class="one">
+            <div class="two">
+                <img src="stopwatch.png" alt="Stopwatch">
+                <h2>Stopwatch</h2>
+                <a href="https://codepen.io/Balpreet-Singh-the-vuer/pen/zxKVqXz" target="_blank">View Project</a>
+            </div>
+             <div class="two">
+                <img src="paint scratch.png" alt="Paint">
+                <h2>Paint</h2>
+                <a href="https://scratch.mit.edu/projects/1197809670" target="_blank">View Project</a>
+            </div>
+             <div class="two">
+                <img src="pacman scratch.png" alt="Pacman">
+                <h2>Pacman</h2>
+                <a href="https://scratch.mit.edu/projects/1196087430" target="_blank">View Project</a>
+            </div>
+        </div>
+    </body>
+</html>
